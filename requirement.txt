@@ -1,0 +1,46 @@
+# --- Core AI & LLM Frameworks ---
+langchain==0.3.27
+langchain-community==0.3.27
+langchain-core==0.3.73
+langchain-groq==0.3.7
+langchain-huggingface==0.3.1
+langchain-text-splitters==0.3.9
+groq==0.31.0
+huggingface-hub==0.34.3
+transformers==4.55.0
+sentence-transformers==5.1.0
+
+# --- Web & API ---
+flask==3.0.0
+flask-cors==4.0.0
+requests==2.32.4
+aiohttp==3.12.15
+httpx==0.28.1
+schedule==1.2.2
+
+# --- Audio & Speech ---
+# Note: If PyAudio fails, you may need 'brew install portaudio'
+PyAudio==0.2.14
+SpeechRecognition==3.14.3
+pyttsx3==2.99
+# Optional: Google Cloud Text-to-Speech (requires GOOGLE_APPLICATION_CREDENTIALS env var)
+# google-cloud-texttospeech==2.16.3
+# google-cloud-speech==2.23.0
+
+# --- Data Science & Vector DB ---
+numpy==2.2.6
+scikit-learn==1.7.1
+scipy==1.15.3
+faiss-cpu==1.11.0.post1
+torch==2.8.0
+pypdf==5.9.0
+
+# --- Utilities & Validation ---
+pydantic==2.11.7
+pydantic-settings==2.10.1
+python-dotenv==1.1.1
+PyYAML==6.0.2
+tqdm==4.67.1
+SQLAlchemy==2.0.42
+pillow==11.3.0
+certifi==2025.8.3
